@@ -27,6 +27,25 @@
 * **Bibliografia**: [https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia)
 
 
+***
+## 4. A Disciplina
+* **A disciplina**: [https://github.com/isel-leic-ipw](https://github.com/isel-leic-ipw)
+* **Objetivos**: 
+  * Javascript programing language; 
+  * Architecture of the world wide web
+  * understand the Hypertext Transfer Protocol (HTTP)
+  * client-side of web applications
+  * server-side of web applications
+  * web APIs 
+  * build concrete end-to-end web applications
+
+* **Tecnologias**: 
+  * JavaScript, supported in server-side by Node.js
+  * JavaScript, client-side by the browser engine
+
+* **Avaliação**: 
+
+
 
 ***
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
