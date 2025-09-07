@@ -1,0 +1,17 @@
+<img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
+
+***
+## 1. Introdução à Programação Web | 2025/2026
+* **Turma**: LEIC31N
+* **IPW**: Introdução à Programação Web
+* **Periodo**: Turma da Noite
+
+***
+## 2. Corpo Docente
+* **Regente**: Luis Falcão
+
+* **Turma Noite**: José Faustino
+* **Regime**: Trabalhador/Professor
+* **SetorPP: 20 anos em IT setor da Banca e Seguros
+* **Email**: jose.faustino@isel.pt
+
