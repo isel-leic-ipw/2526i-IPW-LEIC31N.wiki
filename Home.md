@@ -15,6 +15,7 @@
 * **Regime**: Trabalhador/Professor
 * **Setor**: 25 anos em IT setor da Banca e Seguros
 * **Email**: jose.faustino@isel.pt
+* **LinkedIn**: [https://www.linkedin.com/in/fstn/](https://www.linkedin.com/in/fstn/)
 * **Regente**: Luis Falcão
 
 ***
