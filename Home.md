@@ -20,10 +20,10 @@
 
 ***
 ## 3. Ferramentas de suporte
-* **Moodle**: [text](url)
+* **Moodle**: [https://2526moodle.isel.pt/course/view.php?id=9469](https://2526moodle.isel.pt/course/view.php?id=9469)
 * **Slack**: <link>
 * **GitHub**: [https://github.com/isel-leic-ipw/](https://github.com/isel-leic-ipw/)
-
+* **Remoto**: Em definição
 
 ***
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
