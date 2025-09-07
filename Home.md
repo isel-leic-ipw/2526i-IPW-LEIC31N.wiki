@@ -30,6 +30,9 @@
 ***
 ## 4. A Disciplina
 * **A disciplina**: [https://github.com/isel-leic-ipw](https://github.com/isel-leic-ipw)
+* **Avaliação**: 
+  * 
+
 * **Objetivos**: 
   * Javascript programing language; 
   * Architecture of the world wide web
@@ -46,8 +49,6 @@
   * Nodejs
   * Git
 
-* **Avaliação**: 
-  * 
 
 
 ***
