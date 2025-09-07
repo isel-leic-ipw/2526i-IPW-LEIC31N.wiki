@@ -48,7 +48,7 @@
   * Git
 
 ***
-## 5. Avaliação
+## 5. Avaliação (em atualização)
 * **Composição**:  Learning outcomes are assessed individually in the following components: test [T] + practical work [P].
 
 * **The final grade**: will be the best grade obtained through the following formula:
