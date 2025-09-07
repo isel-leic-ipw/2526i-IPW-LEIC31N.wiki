@@ -5,6 +5,9 @@
 * **Turma**: LEIC31N
 * **IPW**: Introdução à Programação Web
 * **Periodo**: Turma da Noite
+* **Horário**:
+> * 2.ª feira, 20h00-23h00
+> * 5.ª feira, 18h30-20h00
 
 ***
 ## 2. Corpo Docente
