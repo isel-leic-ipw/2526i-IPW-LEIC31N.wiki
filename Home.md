@@ -11,19 +11,18 @@
 
 ***
 ## 2. Corpo Docente
-* **Regente**: Luis Falcão
-
 * **Turma Noite**: José Faustino
 * **Regime**: Trabalhador/Professor
 * **Setor**: 25 anos em IT setor da Banca e Seguros
 * **Email**: jose.faustino@isel.pt
+* **Regente**: Luis Falcão
 
 ***
 ## 3. Ferramentas de suporte
 * **Moodle**: [https://2526moodle.isel.pt/course/view.php?id=9469](https://2526moodle.isel.pt/course/view.php?id=9469)
-* **Slack**: <tbd>
+* **Slack**: tbd
 * **GitHub**: [https://github.com/isel-leic-ipw/](https://github.com/isel-leic-ipw/)
-* **Remoto**: <tbd>
+* **Remoto**: tbd
 * **Bibliografia**: [https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia)
 
 
@@ -42,9 +41,12 @@
 * **Tecnologias**: 
   * JavaScript, supported in server-side by Node.js
   * JavaScript, client-side by the browser engine
+  * Vscode
+  * Nodejs
+  * Git
 
 * **Avaliação**: 
-
+  * 
 
 
 ***
