@@ -15,6 +15,12 @@
 
 * **Turma Noite**: José Faustino
 * **Regime**: Trabalhador/Professor
-* **SetorPP: 20 anos em IT setor da Banca e Seguros
+* **Setor**: 25 anos em IT setor da Banca e Seguros
 * **Email**: jose.faustino@isel.pt
+
+***
+## 3. Ferramentas de suporte
+* **Moodle**: <link>
+* **Slack**: <link>
+* **GitHub: <link>
 
