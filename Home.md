@@ -21,9 +21,9 @@
 ***
 ## 3. Ferramentas de suporte
 * **Moodle**: [https://2526moodle.isel.pt/course/view.php?id=9469](https://2526moodle.isel.pt/course/view.php?id=9469)
-* **Slack**: tbd
+* **Slack**: [https://app.slack.com/client/T09ESEMSRS4](https://app.slack.com/client/T09ESEMSRS4)
 * **GitHub**: [https://github.com/isel-leic-ipw/](https://github.com/isel-leic-ipw/)
-* **Remoto**: tbd
+* **Remoto**: tbd (Teams ou Zoom)
 * **Bibliografia**: [https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Bibliografia)
 
 
