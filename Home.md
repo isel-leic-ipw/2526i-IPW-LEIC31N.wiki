@@ -1,5 +1,9 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
+<br>
+<img src="https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/blob/ffb3e3f0725623f61aa857035b83b6ca46e1d320/qrcode_github.com.png" />
+
+
 ***
 ## 1. Introdução à Programação Web | 2025/2026
 * **Turma**: LEIC31N
