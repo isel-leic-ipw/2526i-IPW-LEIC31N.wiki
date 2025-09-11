@@ -7,6 +7,7 @@
    * +, ${}
 1. Boleanos e operadores
    * &&,||, !
-
+1. Vazios
+   * null, undefined
 
 
