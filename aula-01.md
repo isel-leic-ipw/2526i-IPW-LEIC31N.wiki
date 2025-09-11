@@ -1,3 +1,4 @@
+# Parte 1
 1. Olá Mundo
 1. Declaração de váriaveis
    * var, let, "use strict"
@@ -9,5 +10,14 @@
    * &&,||, !
 1. Tipos e vazios
    * typeof, null, undefined
+1. Comparadores
+   * >, >=, ==, !=
 
+# Parte 2
+1. Fluxo de execução
+1. if-then-else
+1. while, do-while, for, break
+1. switch
 
+# Parte 3
+1. Funções
