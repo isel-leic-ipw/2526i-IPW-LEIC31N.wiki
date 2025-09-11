@@ -7,7 +7,7 @@
    * +, ${}
 1. Boleanos e operadores
    * &&,||, !
-1. Vazios
-   * null, undefined
+1. Tipos e vazios
+   * typeof, null, undefined
 
 
