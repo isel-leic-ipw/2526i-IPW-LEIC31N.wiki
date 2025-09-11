@@ -21,3 +21,5 @@
 
 # Parte 3
 1. Funções
+  * Como valor; Com declaração; Arrow/lambda
+  * Recursividade
