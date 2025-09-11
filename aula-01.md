@@ -23,3 +23,10 @@
 1. Funções
   * Como valor; Com declaração; Arrow/lambda
   * Recursividade
+
+# Parte 4
+1. Arrays
+  * declaração
+  * Iteração
+
+
