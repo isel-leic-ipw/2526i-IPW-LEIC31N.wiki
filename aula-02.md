@@ -16,10 +16,14 @@
 1. Módulos
 1. Prototypes
 
-# Próxima aula
+# Próxima aula prática
+1. Preparação do ambiente
 1. Exercícios a resolver na próxima aula
+1. GitHub
 1. Exceções
 1. javascript em página web
+
+# Próxima aula teorica
 1. Programação assíncrona (conceitos, callback, promise)
 
 
