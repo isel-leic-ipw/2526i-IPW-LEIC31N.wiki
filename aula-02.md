@@ -20,6 +20,6 @@
 1. Exercícios a resolver na próxima aula
 1. Exceções
 1. javascript em página web
-1. Programação assíncrona
+1. Programação assíncrona (conceitos, callback, promise)
 
 
