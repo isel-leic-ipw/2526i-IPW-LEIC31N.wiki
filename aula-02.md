@@ -11,3 +11,15 @@
 1. map
 1. reduce
 1. Composição
+
+# Parte 4 - Prototypes
+1. Módulos
+1. Prototypes
+
+# Próxima aula
+1. Exercícios a resolver na próxima aula
+1. Exceções
+1. javascript em página web
+1. Programação assíncrona
+
+
