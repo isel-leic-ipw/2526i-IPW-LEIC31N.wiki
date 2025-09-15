@@ -10,8 +10,8 @@
 * **IPW**: Introdução à Programação Web
 * **Periodo**: Turma da Noite
 * **Horário**:
-> * 2.ª feira, 20h00-23h00 | [E.1.08; G.0.18 LS4]
-> * 5.ª feira, 18h30-20h00 | [E.1.08]
+> * 2.ª feira, 20h00-21h30 | [E.1.08]
+> * 5.ª feira, 20h00-23h00 | [G.0.18 LS4 (Laboratório)]
 
 ***
 ## 2. Corpo Docente
