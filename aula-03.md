@@ -6,13 +6,15 @@
 1. git
 [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
+# Parte 3 - Git
+1. Arquitetura de alto nivel
+1. git CLI
+
+
 
 # Parte 2 - Exercicios
 1. 
 
-# Parte 3 - Git
-1. Arquitetura de alto nivel
-1. git CLI
-1. Integração vscode
+
 
 
