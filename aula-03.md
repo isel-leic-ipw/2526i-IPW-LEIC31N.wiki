@@ -6,9 +6,9 @@
 1. git
 [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
-# Parte 3 - Git
+# Parte 2 - Git
 1. Arquitetura de alto nivel
-1. git CLI
+1. [text](url)
 
 
 
