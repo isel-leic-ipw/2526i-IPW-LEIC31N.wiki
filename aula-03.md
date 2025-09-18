@@ -27,6 +27,28 @@ const oFiltered = filterProperties(props, o)
 // oFiltered: {a: 1, b: 'Thor', d: {x: 10}}
 ```
 
+1. Exercicio #2
+**filterPropertiesN(propNames,objs)**
+Receives a string array in propNames and an object array in objs.
+Returns a new object array with objects produced by applying the filterProperties function with propNames to each object in objs.
 
+NOTE: In this implementation, the usage of any cycle instruction (for/while) or the Array.forEach method reduces the grade by 50%.
 
+```
+const objs = [
+   {a: 1, b: 'Thor', c: [1,2,3], d: {x: 10}, e: 2, f: 'Captain America'},
+   {b: 'Hulk', a: [1,2,3], d: {x: 10}, e: 2, g: false}, 
+   {x: 'Vision', y: false}
+]
 
+const props = ['b', 'd', 'g', 'a']
+const objsFiltered = filterPropertiesN(props, objs)
+/*
+ objsFiltered: [
+   {a: 1, b: 'Thor', d: {x: 10}},
+   {b: 'Hulk', a: [1,2,3], d: {x: 10}, g: false}, 
+   { }
+ ]
+*/
+
+```
