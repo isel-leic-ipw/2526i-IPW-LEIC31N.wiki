@@ -14,8 +14,7 @@
 
 ***
 
-1. Exercicio #1
-**filterProperties(propNames,obj)**
+**Exercicio #1 filterProperties(propNames,obj)**
 
 Receives a string array in propNames and an object in obj.
 Returns a new object with the properties from obj whose names are present in propNames.
@@ -32,14 +31,14 @@ const oFiltered = filterProperties(props, o)
 
 ***
 
-1. Exercicio #2
-**filterPropertiesN(propNames,objs)**
+**Exercicio #2 filterPropertiesN(propNames,objs)**
+
 Receives a string array in propNames and an object array in objs.
 Returns a new object array with objects produced by applying the filterProperties function with propNames to each object in objs.
 
 NOTE: In this implementation, the usage of any cycle instruction (for/while) or the Array.forEach method reduces the grade by 50%.
 
-```
+```javascript
 const objs = [
    {a: 1, b: 'Thor', c: [1,2,3], d: {x: 10}, e: 2, f: 'Captain America'},
    {b: 'Hulk', a: [1,2,3], d: {x: 10}, e: 2, g: false}, 
@@ -57,3 +56,12 @@ const objsFiltered = filterPropertiesN(props, objs)
 */
 
 ```
+
+***
+
+**Exercicio #3 Override console.log**
+
+Write a JavaScript function that overrides the default console.log behavior so that every message logged to the console is automatically prefixed with the current date and time.
+
+
+
