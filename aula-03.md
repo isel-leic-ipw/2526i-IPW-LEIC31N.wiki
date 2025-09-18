@@ -19,13 +19,14 @@ Returns a new object with the properties from obj whose names are present in pro
 If propNames contains names that do not exist in obj, those properties are not added to the returned object.
 
 Example
-`
+```javascript
 const o = {a: 1, b: 'Thor', c: [1,2,3], d: {x: 10}, e: 2, f: 'Captain America'}
 
 const props = ['b', 'd', 'g', 'a']
 const oFiltered = filterProperties(props, o)
 // oFiltered: {a: 1, b: 'Thor', d: {x: 10}}
-`
+```
+
 
 
 
