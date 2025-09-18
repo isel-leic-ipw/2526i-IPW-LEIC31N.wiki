@@ -63,5 +63,21 @@ const objsFiltered = filterPropertiesN(props, objs)
 
 Write a JavaScript function that overrides the default console.log behavior so that every message logged to the console is automatically prefixed with the current date and time.
 
+Note: You can use Date() to get a string with the current date and time in the default format.
+
+Example:
+```javascript
+console.log("Hello, world!");
+
+````
+
+
+Output
+```javascript
+Mon Sep 15 2025 10:42:30 GMT+0000 (Coordinated Universal Time) - Hello, world!
+
+````
+
+
 
 
