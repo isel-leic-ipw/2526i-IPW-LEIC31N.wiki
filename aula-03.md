@@ -11,6 +11,9 @@
 
 
 # Parte 3 - Exercícios
+
+***
+
 1. Exercicio #1
 **filterProperties(propNames,obj)**
 
@@ -26,6 +29,8 @@ const props = ['b', 'd', 'g', 'a']
 const oFiltered = filterProperties(props, o)
 // oFiltered: {a: 1, b: 'Thor', d: {x: 10}}
 ```
+
+***
 
 1. Exercicio #2
 **filterPropertiesN(propNames,objs)**
