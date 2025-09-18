@@ -26,7 +26,7 @@ git status
 
 ```shell
 git clone <repo url>
-git clone https://github.com/isel-leic-ls/FSTN.git
+git clone https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N.git
 ```
 
 
