@@ -8,11 +8,10 @@
 
 # Parte 2 - Git
 1. Arquitetura de alto nivel
-1. [text](url)
+1. [Introdução ao GIT](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Git)
 
 
-
-# Parte 2 - Exercicios
+# Parte 3 - Exercicios
 1. 
 
 
