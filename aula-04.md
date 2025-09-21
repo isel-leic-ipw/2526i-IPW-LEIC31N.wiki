@@ -33,7 +33,7 @@ Se temos multitasking podemos dar a sensação de execução simultânea. Mas na
 
 > Qual será o valor mínimo? 
 
-> Diria 11seg. Como fazer isso? 
+> Diria ?? seg. Como fazer isso? 
 
 Na prática quando estamos a ler o ficheiro o que mais “tem” trabalho é o device disco e a RAM (DMA). 
 O cpu é usado para fazer o cálculo. Logo o sistema operativo enquanto o processo A está a ler o ficheiro A1, pode arrancar o P1. 
