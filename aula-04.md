@@ -10,7 +10,7 @@
 1. Callbacks
 1. Promises
 
-# Teoria do síncrono
+# Teoria do assíncrono
 * arquitetura cpu 1 core, ram, devices (disco), gpu; 
 
 * programa A 
