@@ -18,8 +18,8 @@
 
 # Parte 5 - 1º Trabalho
 1. Trabalho individual
-2. Dividido em 2 partes
-3. Data entrega a 19/10 23:59
+2. Dividido em 2 partes - 4 exercicios e um programa nodejs
+3. 2 Datas de entrega
 4. Entrega deverá ser realizada no Git Privado individual do aluno
 5. [Enunciado](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Trabalho-01)
 
