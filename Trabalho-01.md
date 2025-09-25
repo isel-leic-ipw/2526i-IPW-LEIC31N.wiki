@@ -252,3 +252,198 @@ console.log(obj.compute(10)); // Logs execution time, e.g, returns 20
 **Hint:**
 - Use `performance.now()` (or `Date.now()`) to measure time.
 - Use `apply` to call the original method with the correct context and arguments.
+
+
+# Part 2 - Node application
+
+## Foreword
+
+This part requires that your code makes HTTP requests to the [Football API](https://www.football-data.org/).
+To access this API, each student must have the API key that identifies the student application's requests (obtain by email after sign in). That key must be included in the header X-Auth-Token of each HTTP request. Note that this is a free API, and therefore it has [rate limits](https://www.football-data.org/pricing) for your requests. Be sure you understand and comply to these limits.
+
+## Application requirements
+
+This application reads event ids from a json file, with the following format:
+
+```json
+{
+  "teams-ids" : [
+      "1903",
+      "496",
+      "498",
+      "503"
+  ]
+}
+
+```
+
+ and produces a  JSON file containing the name of the players of each team  (if one exists), as shown in following example:
+
+```json
+{
+  {
+    id: 1903,
+    name: 'Sport Lisboa e Benfica',
+    players: [
+      'Anatolii Trubin',
+      'Samuel Soares',
+      'Diogo Ferreira',
+      'Gonçalo Sobral',
+      'Joshua Wynder',
+      'Gonçalo Oliveira',
+      'Leandro Santos',
+      'Rafa Obrador',
+      'Heorhii Sudakov',
+      'Andreas Schjelderup',
+      'Richard Rios',
+      'Franjo Ivanovic',
+      'Diogo Prioste',
+      'Nuno Félix',
+      'João Veloso',
+      'Vangelis Pavlidis',
+      'João Rêgo',
+      'Samuel Dahl',
+      'Enzo Barrenechea',
+      'Leandro Barreiro Martins',
+      'Amar Dedić',
+      'Alexander Bah',
+      'Fredrik Aursnes',
+      'Bruma',
+      'Dodi Lukebakio',
+      'Nicolás Otamendi',
+      'Manu Silva',
+      'Antonio Silva',
+      'Gianluca Prestianni',
+      'Tomas Araujo',
+      'Henrique Araujo'
+    ]
+  },
+  {
+    id: 496,
+    name: 'Rio Ave FC',
+    players: [
+      'Kevin Chamorro',       'Cezary Miszta',
+      'Alfonso Pastor',       'Pedro Virgínia',
+      'Omar Richards',        'Jakub Brabec',
+      'Georgios Liavas',      'Jonathan Panzo',
+      'Joao Tome',            'Nikos Athanasiou',
+      'Andreas Ndoj',         'Francisco Petrasso',
+      'Vinicius Cressi',      'Julien Lomboto',
+      'Lorent Talla',         'Theofanis Bakoulas',
+      'Antonis Papakanellos', 'Rafael Genuino',
+      'Dijar Ferati',         'Marc Gual Huguet',
+      'Dario Špikić',         'Clayton',
+      'Tobias Medina',        'Karem Zoabi',
+      'Valentim Sousa',       'Naziru Shuabiu',
+      'Brandon Aguilera',     'João Graça',
+      'André Luiz',           'Nelson Abbey',
+      'Ole Pohlmann',         'Tamás Nikitscher',
+      'Marious Vrousai',      'Eric da Silva Moreira',
+      'Amine Rehmi'
+    ]
+  },
+  {
+    id: 498,
+    name: 'Sporting Clube de Portugal',
+    players: [
+      'Rui Silva',
+      'João Virgínia',
+      'Diego Calai',
+      'Francisco Silva',
+      'Georgios Vagiannidis',
+      'Zeno Debast',
+      'Eduardo Quaresma',
+      'Ousmane Diomande',
+      'Rayan Lucas',
+      'Maximiliano Araújo',
+      'Giorgi Kochorashvili',
+      'Alisson Santos',
+      'João Simões',
+      'Eduardo Felicíssimo',
+      'Kaua Wellhington Oliveira Pinto',
+      'Luis Suárez',
+      'Fotis Ioannidis',
+      'Mauro Couto',
+      'Geovany Quenda',
+      'Lucas Anjos',
+      'Gonçalo Inácio',
+      'Geny Catamo',
+      'Daniel Bragança',
+      'Pedro Gonçalves',
+      'Morten Hjulmand',
+      'Ricardo Mangas',
+      'Hidemasa Morita',
+      'Nuno Santos',
+      'Matheus Reis',
+      'Trincão',
+      'Jerry St. Juste',
+      'Rodrigo Ribeiro',
+      'Ivan Fresneda',
+      'Mateo Tanlongo'
+    ]
+  },
+  {
+    id: 503,
+    name: 'FC Porto',
+    players: [
+      'Diogo Costa',       'Andorinha',
+      'Cláudio Ramos',     'Diogo Fernandes',
+      'Dominik Prpić',     'Martim Fernandes',
+      'Gabriel Brás',      'William da Silva',
+      'Tomás Pérez',       'Victor Froholdt',
+      'Rodrigo Mora',      'André Oliveira',
+      'Deniz Gul',         'Bryan Caicedo',
+      'André Miranda',     'Alan Varela',
+      'Gabriel Veiga',     'Jakub Kiwior',
+      'Borja Sainz',       'Zaidu Sanusi',
+      'Moura',             'Nehuén Pérez',
+      'Stephen Eustáquio', 'Jan Bednarek',
+      'Luuk de Jong',      'Pablo Rosario',
+      'Yann Karamoh',      'Pepê',
+      'Pedro Lima',        'Samu Omorodion',
+      'Angel Alarcon',     'Alberto Baio'
+    ]
+  }
+}
+
+{
+ "teams": [
+   {
+     “id”: xxxx,
+     “name”: “xxxx”,
+     “players” : [ 
+	“player1”,
+	“player2”,
+	“playerN”
+       ] 
+   },
+   {
+     “id”: xxxx,
+     “name”: “xxxx”,
+     “players” : [ 
+	“player1”,
+	“player2”,
+	“playerN”
+       ] 
+   },
+    {
+     “id”: xxxx,
+     “name”: “xxxx”,
+     “players” : [ 
+	“player1”,
+	“player2”,
+	“playerN”
+       ] 
+   }
+ ]
+}
+
+```
+
+Implement two versions of the application:
+
+1. Using Promises explicitly
+2. Using the async/await style
+
+REMARK: The students should consider and find solutions for the limitations of this free API, namely the Rate Limits in terms of the number of requests per day and per second.
+
