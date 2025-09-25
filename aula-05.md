@@ -21,7 +21,7 @@
 2. Dividido em 2 partes
 3. Data entrega a 19/10 23:59
 4. Entrega deverá ser realizada no Git Privado individual do aluno
-5. Enunciado
+5. [Enunciado](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/Trabalho-01)
 
 # Parte 6 - Esclarecimento dúvidas / Tempo Livre
 
