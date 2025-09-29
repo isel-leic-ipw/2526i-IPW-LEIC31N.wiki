@@ -10,7 +10,9 @@
 # Parte 2 - Duvidas do trabalho
 1. Preparação: Git Clone
 1. Entrega: Git, add, commit, push, tag
-> git tag -a 0.0.2 -m "Entrega do Trabalho Parte 1"
+> git tag -a 0.0.1 -m "Entrega do Trabalho Parte 1"
+
+> git push origin 0.0.1
 
 
 # Parte 6 - Esclarecimento dúvidas / Tempo Livre
