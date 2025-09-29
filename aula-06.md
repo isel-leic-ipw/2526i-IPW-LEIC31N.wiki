@@ -12,6 +12,7 @@
 1. Entrega: Git, add, commit, push, tag
 > git tag -a 0.0.2 -m "Entrega do Trabalho Parte 1"
 
+
 # Parte 6 - Esclarecimento dúvidas / Tempo Livre
 
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
