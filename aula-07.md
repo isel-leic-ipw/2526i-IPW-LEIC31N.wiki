@@ -21,7 +21,10 @@
 1. Em código "Cliente"
 1. Em Browser
 
-# Parte 4 - Trabalho
+# Parte 4 - Routes
+1. Routes
+
+# Parte 5 - Trabalho
 1. Esclarecimento de dúvidas
 1. Tempo livre
 
