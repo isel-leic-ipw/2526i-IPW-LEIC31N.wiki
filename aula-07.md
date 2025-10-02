@@ -12,8 +12,14 @@
 1. Uma Web Estatica
 1. Uma API Básica
 1. Acesso ao request
+ * Protocolo://server:porto/path?parameters
+ * Method GET/POST/PUT/DELETE
+ * Query Parameters
+ * Path Parameters
+ * Body
+
 1. Return Codes
-1. Exceções
+
 
 # Parte 3 - Invocando APIs (1h)
 1. No editor
@@ -21,10 +27,7 @@
 1. Em código "Cliente"
 1. Em Browser
 
-# Parte 4 - Routes
-1. Routes
-
-# Parte 5 - Trabalho
+# Parte 4 - Trabalho
 1. Esclarecimento de dúvidas
 1. Tempo livre
 
