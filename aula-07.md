@@ -17,7 +17,7 @@
 
 # Parte 3 - Invocando APIs (1h)
 1. No editor
-1. Em Postman/Insomnia/[Bruno](https://www.usebruno.com/)
+1. Em [Postman](https://www.postman.com/downloads/)/[Insomnia](https://insomnia.rest/)/[Bruno](https://www.usebruno.com/)
 1. Em código "Cliente"
 1. Em Browser
 
