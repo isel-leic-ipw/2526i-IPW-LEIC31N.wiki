@@ -17,6 +17,7 @@
 
 # Parte 3 - Invocando APIs (1h)
 1. No editor
+1. Em Postman/Insomnia/Bruno
 1. Em código "Cliente"
 1. Em Browser
 
