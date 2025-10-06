@@ -447,3 +447,6 @@ Implement two versions of the application:
 
 REMARK: The students should consider and find solutions for the limitations of this free API, namely the Rate Limits in terms of the number of requests per day and per second.
 
+REMARK2: Don't forget the **MOCHA TESTS!!!!**
+
+
