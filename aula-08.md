@@ -1,5 +1,7 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
+# Parte 0 - Errata error/catch
+
 # Parte 1 - Tests
 1. Testes unitários
 1. Framework Mocha + Assert
