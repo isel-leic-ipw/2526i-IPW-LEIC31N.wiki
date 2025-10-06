@@ -20,7 +20,7 @@ The delivery method is done in 2 steps:
 ## Part 1 - JavaScript Functions
 
 
-Implement the following JavaScript function and create tests that confirm the described behavior:
+Implement the following JavaScript function and create **MOCHA TESTS** that confirm the described behavior:
 
 
 
