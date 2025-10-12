@@ -90,7 +90,7 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 
 ---
 
-## 🎨 Parte 2 – CSS
+## Parte 2 – CSS
 
 ### O que é CSS
 **CSS (Cascading Style Sheets)** define a aparência visual do HTML.  
@@ -102,8 +102,23 @@ Pode ser aplicado de três formas:
 ---
 
 ### Sintaxe Básica
+```html
+<seletor> {
+  propriedade: valor;
+}
+```
 
-➡️ **Colocar aqui o exemplo:** `Sintaxe CSS Básica`
+### Exemplo
+```html
+body {
+  font-family: Arial;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  color: #0078d4;
+}
+```
 
 ---
 
