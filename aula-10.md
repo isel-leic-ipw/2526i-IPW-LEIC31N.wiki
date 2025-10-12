@@ -220,24 +220,11 @@ footer {
 }
 
 ```
----
 
-## 🧩 Atividade Prática
-1. Adiciona uma **lista de links** no `<nav>` e aplica estilos com CSS.  
-2. Muda a cor de fundo do `<header>` e a cor do texto no `<footer>`.  
-3. Experimenta alterar o tipo de letra e o tamanho dos parágrafos.
 
----
-
-## 🧠 Recapitulação
-- O **HTML** define a estrutura.  
-- O **CSS** define o estilo.  
-- Juntos, constroem a base de qualquer página web.
-
----
 
 ## 🔗 Ferramentas Úteis
 - [MDN Web Docs – HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)  
 - [MDN Web Docs – CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)  
 - [CodePen.io](https://codepen.io/) – para testar código online  
-- [Visual Studio Code](https://code.visualstudio.com/) – editor recomendado
+- [Visual Studio Code](https://code.visualstudio.com/)
