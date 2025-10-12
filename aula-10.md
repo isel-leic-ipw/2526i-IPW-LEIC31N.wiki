@@ -1,0 +1,137 @@
+# Aula 10: HTML e CSS
+
+## Objetivo da Aula
+Conceitos fundamentais de **HTML** e **CSS**
+
+**Duração total:** 1 hora  
+- 30 min: HTML (teoria + prática)  
+- 30 min: CSS (teoria + prática)
+
+---
+
+## 🧱 Parte 1 – HTML
+
+### O que é HTML
+**HTML (HyperText Markup Language)** é a linguagem usada para estruturar o conteúdo de páginas web.  
+Cada elemento é definido por **tags** que indicam o tipo e função de cada parte do conteúdo.
+
+---
+
+### Estrutura Base do Documento
+
+➡️ **Colocar aqui o exemplo:** `Estrutura Base do Documento (HTML)`
+
+**Explicação rápida:**
+- `<html>` → raiz do documento  
+- `<head>` → informações sobre a página (título, estilos, scripts)  
+- `<body>` → conteúdo visível no browser  
+
+---
+
+### Tags de Conteúdo
+
+```html
+<h1>Título principal</h1>
+<h2>Subtítulo</h2>
+<p>Parágrafo de texto.</p>
+<a href="https://www.google.com">Link</a>
+<img src="imagem.jpg" alt="Descrição da imagem">
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+<ol>
+  <li>Primeiro</li>
+  <li>Segundo</li>
+</ol>
+```
+
+
+**Principais tags:**
+- Títulos: `<h1>` até `<h6>`  
+- Parágrafos: `<p>`  
+- Listas: `<ul>`, `<ol>`, `<li>`  
+- Links: `<a>`  
+- Imagens: `<img>`
+
+---
+
+### Estruturação de Página (HTML Semântico)
+
+➡️ **Colocar aqui o exemplo:** `Estruturação de Página (HTML Semântico)`
+
+**Tags semânticas:**
+- `<header>` – cabeçalho da página  
+- `<nav>` – menu de navegação  
+- `<main>` – conteúdo principal  
+- `<section>` e `<article>` – blocos de conteúdo  
+- `<footer>` – rodapé  
+
+---
+
+## 🎨 Parte 2 – CSS
+
+### O que é CSS
+**CSS (Cascading Style Sheets)** define a aparência visual do HTML.  
+Pode ser aplicado de três formas:  
+1. Inline – diretamente no elemento  
+2. Interno – dentro da tag `<style>` no `<head>`  
+3. Externo – num ficheiro separado `.css`
+
+---
+
+### Sintaxe Básica
+
+➡️ **Colocar aqui o exemplo:** `Sintaxe CSS Básica`
+
+---
+
+### Seletores e Propriedades Comuns
+
+➡️ **Colocar aqui o exemplo:** `Seletores e Propriedades Comuns (CSS)`
+
+**Tipos de seletores:**
+- Por tag (ex: `p`)  
+- Por classe (ex: `.intro`)  
+- Por id (ex: `#principal`)  
+- Por relação (ex: `nav a`)
+
+**Propriedades úteis:**
+- **Cores:** `color`, `background-color`  
+- **Texto:** `font-size`, `font-family`, `text-align`  
+- **Espaçamento:** `margin`, `padding`  
+- **Bordas:** `border`  
+- **Layout:** `display`, `width`, `height`
+
+---
+
+## 💻 Exemplo Completo
+
+Cria dois ficheiros:  
+- `index.html`  
+- `style.css`  
+
+➡️ **Colocar aqui o exemplo:** `index.html`  
+➡️ **Colocar aqui o exemplo:** `style.css`
+
+---
+
+## 🧩 Atividade Prática
+1. Adiciona uma **lista de links** no `<nav>` e aplica estilos com CSS.  
+2. Muda a cor de fundo do `<header>` e a cor do texto no `<footer>`.  
+3. Experimenta alterar o tipo de letra e o tamanho dos parágrafos.
+
+---
+
+## 🧠 Recapitulação
+- O **HTML** define a estrutura.  
+- O **CSS** define o estilo.  
+- Juntos, constroem a base de qualquer página web.
+
+---
+
+## 🔗 Ferramentas Úteis
+- [MDN Web Docs – HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)  
+- [MDN Web Docs – CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)  
+- [CodePen.io](https://codepen.io/) – para testar código online  
+- [Visual Studio Code](https://code.visualstudio.com/) – editor recomendado
