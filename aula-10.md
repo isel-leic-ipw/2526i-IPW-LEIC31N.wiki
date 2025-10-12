@@ -1,3 +1,5 @@
+<img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
+
 # Aula 10: HTML e CSS
 
 ## Parte 0 - Sumário
@@ -224,7 +226,8 @@ footer {
 
 
 ## Ferramentas
-- [MDN Web Docs – HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)  
-- [MDN Web Docs – CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)  
-- [CodePen.io](https://codepen.io/) – para testar código online  
+- [MDN Web Docs – HTML](https://developer.mozilla.org/pt-PT/docs/Web/HTML)  
+- [MDN Web Docs – CSS](https://developer.mozilla.org/pt-PT/docs/Web/CSS)  
 - [Visual Studio Code](https://code.visualstudio.com/)
+
+<img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
