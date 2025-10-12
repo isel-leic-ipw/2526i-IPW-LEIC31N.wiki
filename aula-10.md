@@ -159,8 +159,8 @@ Cria dois ficheiros:
 - `index.html`  
 - `style.css`  
 
-** `index.html`
-```
+**index.html**
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -183,8 +183,43 @@ Cria dois ficheiros:
 </body>
 </html>
 ```
-➡️ **Colocar aqui o exemplo:** `style.css`
+**style.css**
+```html
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f3;
+  margin: 0;
+  padding: 0;
+}
 
+header {
+  background-color: #0078d4;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+a {
+  color: #0078d4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+```
 ---
 
 ## 🧩 Atividade Prática
