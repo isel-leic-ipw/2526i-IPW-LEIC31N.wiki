@@ -1,6 +1,6 @@
 # Aula 10: HTML e CSS
 
-## Objetivo da Aula
+## Parte 0 - Objetivo da Aula
 Conceitos fundamentais de **HTML** e **CSS**
 
 **Duração total:** 1 hora  
@@ -9,7 +9,7 @@ Conceitos fundamentais de **HTML** e **CSS**
 
 ---
 
-## 🧱 Parte 1 – HTML
+## Parte 1 – HTML
 
 ### O que é HTML
 **HTML (HyperText Markup Language)** é a linguagem usada para estruturar o conteúdo de páginas web.  
@@ -19,7 +19,19 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 
 ### Estrutura Base do Documento
 
-➡️ **Colocar aqui o exemplo:** `Estrutura Base do Documento (HTML)`
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>A minha Primeira Página de IPW</title>
+  </head>
+  <body>
+    <h1>Olá, Mundo!</h1>
+    <p>Esta é a minha primeira página web de IPW</p>
+  </body>
+</html>
+```
+
 
 **Explicação rápida:**
 - `<html>` → raiz do documento  
@@ -56,10 +68,7 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 
 ---
 
-### Estruturação de Página (HTML Semântico)
-
-➡️ **Colocar aqui o exemplo:** `Estruturação de Página (HTML Semântico)`
-
+### Outros componentes de Página
 **Tags semânticas:**
 - `<header>` – cabeçalho da página  
 - `<nav>` – menu de navegação  
