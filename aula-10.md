@@ -223,7 +223,7 @@ footer {
 
 
 
-## 🔗 Ferramentas Úteis
+## Ferramentas
 - [MDN Web Docs – HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)  
 - [MDN Web Docs – CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)  
 - [CodePen.io](https://codepen.io/) – para testar código online  
