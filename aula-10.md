@@ -1,11 +1,15 @@
 # Aula 10: HTML e CSS
 
-## Parte 0 - Objetivo da Aula
+## Parte 0 - Sumário
 Conceitos fundamentais de **HTML** e **CSS**
 
 **Duração total:** 1 hora  
-- 30 min: HTML (teoria + prática)  
-- 30 min: CSS (teoria + prática)
+- HTML (teoria + prática)  
+- CSS (teoria + prática)
+
+**Duração total:** 0,5 hora 
+- Dúvidas trabalho
+
 
 ---
 
@@ -70,11 +74,17 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 
 ### Outros componentes de Página
 **Tags semânticas:**
-- `<header>` – cabeçalho da página  
-- `<nav>` – menu de navegação  
-- `<main>` – conteúdo principal  
-- `<section>` e `<article>` – blocos de conteúdo  
-- `<footer>` – rodapé  
+- `<button>` – Botão de ação
+- `<form>` – formulário
+- `<select>` – Drop Down
+- `<div>` – Container agrupador
+- `<script>` – Container agrupador
+- `<a>` – Hiperlink
+- `<img>` – Imagem
+- `<table>` & `<tr>` & `<td>` – tabelas?
+- `<link>` – Importação de ficheiros css
+
+  
 
 ---
 
