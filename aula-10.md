@@ -73,7 +73,7 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 ---
 
 ### Outros componentes de Página
-**Tags semânticas:**
+**Tags:**
 - `<button>` – Botão de ação
 - `<form>` – formulário
 - `<select>` – Drop Down
@@ -82,7 +82,9 @@ Cada elemento é definido por **tags** que indicam o tipo e função de cada par
 - `<a>` – Hiperlink
 - `<img>` – Imagem
 - `<table>` & `<tr>` & `<td>` – tabelas?
+- `<iframe>` – Incluir uma página em outra
 - `<link>` – Importação de ficheiros css
+- `<style>` – Embeber css
 
   
 
