@@ -124,7 +124,19 @@ h1 {
 
 ### Seletores e Propriedades Comuns
 
-➡️ **Colocar aqui o exemplo:** `Seletores e Propriedades Comuns (CSS)`
+```html
+/* Por tag */
+p { color: gray; }
+
+/* Por classe */
+.intro { font-size: 18px; }
+
+/* Por id */
+#principal { border: 1px solid black; }
+
+/* Por relação (descendente) */
+nav a { text-decoration: none; }
+```
 
 **Tipos de seletores:**
 - Por tag (ex: `p`)  
@@ -141,13 +153,36 @@ h1 {
 
 ---
 
-## 💻 Exemplo Completo
+## Exemplo Completo
 
 Cria dois ficheiros:  
 - `index.html`  
 - `style.css`  
 
-➡️ **Colocar aqui o exemplo:** `index.html`  
+** `index.html`
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exemplo HTML + CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo!</h1>
+  </header>
+
+  <main>
+    <p class="intro">Esta é uma página de exemplo com HTML e CSS.</p>
+    <a href="#">Saiba mais</a>
+  </main>
+
+  <footer>
+    <p>© 2025 Aula Web</p>
+  </footer>
+</body>
+</html>
+```
 ➡️ **Colocar aqui o exemplo:** `style.css`
 
 ---
