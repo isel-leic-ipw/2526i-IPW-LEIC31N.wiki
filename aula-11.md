@@ -1,5 +1,11 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
+## 0 - Sumário
+- Opção 1: Finalização do trabalho 1
+- Opção 2: Exercício prático - web API
+- Opção 3: Teórica Bases de dados
+
+
 
 ## 1 - Exercicio Pratico
 
