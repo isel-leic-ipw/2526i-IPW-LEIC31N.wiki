@@ -23,3 +23,12 @@
 - Passar o controlo ao proximo middleware atraves do metodo next()
 - Ou terminal o ciclo de execução enviando resposta.
 
+---
+
+## 3. Divisão de aplicação
+- Front (web, App, ...)
+- server
+- webapi (<dominio>_webapi.mjs)
+- serviços (<dominio>_service.mjs
+- dados (<dominio_data_<tipo>.mjs)
+- BD
