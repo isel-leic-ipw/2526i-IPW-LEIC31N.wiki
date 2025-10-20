@@ -15,5 +15,11 @@
 
 ---
 
-## 1. Conceito de Middleware
-### Capa de interceção de pedidos
+## 2. Conceito de Middleware
+- Capa de interceção de pedidos
+- Permite execução de lógica complementar
+- Execução de "politicas" transversais
+- Modificar os objetos de req e res antes de passar á aplicação (e.g. token por user)
+- Passar o controlo ao proximo middleware atraves do metodo next()
+- Ou terminal o ciclo de execução enviando resposta.
+
