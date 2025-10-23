@@ -27,8 +27,9 @@
 ## Open API Definition
 - Conceito: 
 
-- Ferramentas:
-OpenAPI
-- Exemplo: 
-[https://editor.swagger.io](https://editor.swagger.io/?_gl=1*1xdmmi*_gcl_au*MTg3NTA5NzQ4OC4xNzYxMjQxOTY0)
+- Referencias:
+[Open API Wikipedia](https://en.wikipedia.org/wiki/OpenAPI_Specification)
+
+- Exemplo de Editor: 
+[https://editor.swagger.io](https://editor.swagger.io/)
 
