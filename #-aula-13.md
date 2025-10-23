@@ -1,15 +1,19 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 ## 0 - Sumário
+- Anuncios
 - Trabalho prático #2
 - Open API Definition
 - Exercícios
 
 <br>
 
+## Anuncios
+`2º trabalho - entrega`: 23/11/2025
+
 ## 1 - Trabalho Pratico #2
 
-- `Data entrega` – 27/11/2025
+- `Data entrega` – 23/11/2025
 - `Enunciado` – [link](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/%23-Trabalho-02)
 
 
