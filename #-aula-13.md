@@ -34,3 +34,9 @@
 - Exemplo de Editor: 
 [https://editor.swagger.io](https://editor.swagger.io/)
 
+
+---
+## Exercicio prático
+
+
+
