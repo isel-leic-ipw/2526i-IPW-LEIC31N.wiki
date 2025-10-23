@@ -41,14 +41,22 @@
 1. Criar uma aplicação backend que exponha uma api no porto 3000 (server.mjs)
 > Estrutura de users: userId, userName, userToken
 > Estrutura de tasks: taskId, taskName, taskAssignedUserId
-2. Criar uma web API para gerir utilizadores
+
+2. Criar uma web API para gerir utilizadores (saltar esta parte se não há tempo)
 > web Api (users_webapi.mjs)
 > serviço gerir utilizadores (users_service.mjs)
 > persistir em memória (users_data_mem.mjs)
+
 3. Criar uma web API para gerir tarefas
 > web Api (tasks_webapi.mjs)
 > serviço gerir tarefas (tasks_service.mjs)
 > persistir em memória (tasks_data_mem.mjs)
 
+4. Funcionalidades (sem user)
+> Listar tarefas
+> Criar Tarefa
+
+5. Criar middleware para validação de Header de autorização (com user)
+> Listar tarefas
 
 
