@@ -6,18 +6,20 @@
 - Open API Definition
 - Exercícios
 
-<br>
+---
 
 ## Anuncios
-`2º trabalho - entrega`: 23/11/2025
+- `2º trabalho - entrega`: 23/11/2025
+- `3º e 4º trabalho - enunciado`: Est. 01/12/2025
+- `3º trabalho - entrega`: 15/12/2025
+- `4º trabalho - entrega`: 05/01/2025
 
 ## 1 - Trabalho Pratico #2
 
 - `Data entrega` – 23/11/2025
 - `Enunciado` – [link](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/%23-Trabalho-02)
 
-
-<br>
+---
 
 
 ## 1 - Exercicio Pratico #2
