@@ -38,13 +38,13 @@
 ---
 ## Exercicio prático
 
-- Criar uma aplicação backend que exponha uma api no porto 3000 (server.mjs)
-- Estrutura de users: userId, userName, userToken
-- Estrutura de tasks: taskId, taskName, taskAssignedUserId
-
-- Criar uma web API para gerir utilizadores (users_webapi.mjs)
-- Criar um serviço gerir utilizadores (users_service.mjs)
-- Criar um serviço persistir utilizadores em mnemória (users_data_mem.mjs)
+1. Criar uma aplicação backend que exponha uma api no porto 3000 (server.mjs)
+> Estrutura de users: userId, userName, userToken
+> Estrutura de tasks: taskId, taskName, taskAssignedUserId
+2. Criar uma web API para gerir utilizadores
+> web Api (users_webapi.mjs)
+> serviço gerir utilizadores (users_service.mjs)
+> persistir em memória (users_data_mem.mjs)
 
 
 
