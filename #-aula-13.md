@@ -18,6 +18,7 @@
 ## Trabalho Pratico #2
 
 - `Data entrega` – 23/11/2025
+- `Formato` – Grupos de 3 elementos
 - `Enunciado` – [link](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/%23-Trabalho-02)
 
 ---
