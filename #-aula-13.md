@@ -10,7 +10,7 @@
 ## 1 - Trabalho Pratico #2
 
 - `Data entrega` – 27/11/2025
-- `Enunciado` – [text](url)
+- `Enunciado` – [link](https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/wiki/%23-Trabalho-02)
 
 
 <br>
