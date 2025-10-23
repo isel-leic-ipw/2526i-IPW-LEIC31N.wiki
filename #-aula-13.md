@@ -45,7 +45,10 @@
 > web Api (users_webapi.mjs)
 > serviço gerir utilizadores (users_service.mjs)
 > persistir em memória (users_data_mem.mjs)
-
+3. Criar uma web API para gerir tarefas
+> web Api (tasks_webapi.mjs)
+> serviço gerir tarefas (tasks_service.mjs)
+> persistir em memória (tasks_data_mem.mjs)
 
 
 
