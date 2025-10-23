@@ -25,9 +25,10 @@
 
 
 ## Open API Definition
-- Conceito: 
-
-- Referencias:
+- `Conceito`: Standard de mercado utilizado para documentar uma api, descrever a sua exposição e consumo.
+- `Origem`: Herda do formato anterior antes de se tornar um standard - o Swagger
+- `formato`: Ficheiro yaml
+- `Referencias`:
 [Open API Wikipedia](https://en.wikipedia.org/wiki/OpenAPI_Specification)
 
 - Exemplo de Editor: 
