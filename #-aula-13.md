@@ -38,5 +38,5 @@
 ---
 ## Exercicio prático
 
-
+- Criar uma aplicação backend que exponha uma api no porto 3000
 
