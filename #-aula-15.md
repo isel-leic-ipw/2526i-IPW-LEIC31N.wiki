@@ -44,3 +44,11 @@ app.get('/', (req, res) => {
     res.render('index', { title: 'IPW!' });
 });
 ```
+
+* Utilização
+```
+//  route
+app.get('/', (req, res) => {
+    res.render('index', { title: 'IPW!' });
+});
+```
