@@ -65,7 +65,7 @@ app.get('/', (req, res) => {
 ```
 
 # Funcionalidades do Handlebars
-* Ifs
+* IFs
 ```html
 {{#if isLoggedIn}}
     <p>Welcome back!</p>
@@ -73,4 +73,15 @@ app.get('/', (req, res) => {
     <p>Please log in.</p>
 {{/if}}
 ```
+
+* Iteração
+```html
+<ul>
+{{#each items}}
+    <li>{{this}}</li>
+{{/each}}
+</ul>
+```
+
+
 
