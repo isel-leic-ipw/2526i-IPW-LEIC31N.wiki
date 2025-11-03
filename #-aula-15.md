@@ -29,9 +29,18 @@ import { engine } from 'express-handlebars';
 ...
 
 app.engine('hbs', engine({
- defaultLayout: 'index',
- extname: '.hbs' // Use .hbs extension for templates
+    defaultLayout: 'main',
+    extname: '.hbs'
 }));
-
 app.set('view engine', 'hbs');
+app.set('views', '/Users/Fstn/ISEL/IPW/2526i-IPW-LEIC31N/aula15/views');
+
+```
+
+* Utilização
+```
+//  route
+app.get('/', (req, res) => {
+    res.render('index', { title: 'IPW!' });
+});
 ```
