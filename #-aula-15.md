@@ -25,10 +25,10 @@ npm install express express-handlebars
 
 * Configuração do handle bars
 ```
-const exphbs = require('express-handlebars');
+import { engine } from 'express-handlebars';
 ...
 
-app.engine('hbs', exphbs({
+app.engine('hbs', engine({
  defaultLayout: 'index',
  extname: '.hbs' // Use .hbs extension for templates
 }));
