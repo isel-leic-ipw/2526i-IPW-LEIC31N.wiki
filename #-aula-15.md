@@ -24,7 +24,7 @@ npm install express express-handlebars
 ```
 
 * Configuração do handle bars
-```
+```javascript
 import { engine } from 'express-handlebars';
 ...
 
@@ -38,7 +38,7 @@ app.set('views', '/Users/Fstn/ISEL/IPW/2526i-IPW-LEIC31N/aula15/views');
 ```
 
 * Utilização
-```
+```javascript
 //  route
 app.get('/', (req, res) => {
     res.render('index', { title: 'IPW!' });
