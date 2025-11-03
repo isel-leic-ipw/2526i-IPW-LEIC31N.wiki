@@ -58,3 +58,9 @@ app.get('/', (req, res) => {
     </body>
 </html>
 ```
+
+* Template Página
+```html
+<h1>Olá {{title}}</h1>
+
+```
