@@ -68,9 +68,9 @@ app.get('/', (req, res) => {
 * Ifs
 ```html
 {{#if isLoggedIn}}
-<p>Welcome back!</p>
-{{else}}
-<p>Please log in.</p>
+    <p>Welcome back!</p>
+    {{else}}
+    <p>Please log in.</p>
 {{/if}}
 ```
 
