@@ -22,3 +22,15 @@ npm install express express-handlebars
    └── layouts
        └── main.hbs
 ```
+
+* Configuração do handle bars
+```
+const exphbs = require('express-handlebars');
+...
+// Configure Handlebars as the view engine
+app.engine('hbs', exphbs({
+defaultLayout: 'index',
+extname: '.hbs' // Use .hbs extension for templates
+}));
+app.set('view engine', 'hbs');
+```
