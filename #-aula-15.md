@@ -88,4 +88,12 @@ app.get('/', (req, res) => {
 {{> header}}
 ```
 
-
+* Helpers
+```javascript
+helpers: {
+    upper: (text) => text.toUpperCase()
+}
+```
+```html
+<p>{{upper "hello world"}}</p>
+```
