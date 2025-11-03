@@ -14,4 +14,11 @@
 npm install express express-handlebars
 ```
 
-
+* Preparar estrutra de template
+```
+├── server.js
+└── views
+   ├── index.hbs
+   └── layouts
+       └── main.hbs
+```
