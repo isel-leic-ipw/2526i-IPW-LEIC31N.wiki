@@ -62,5 +62,15 @@ app.get('/', (req, res) => {
 * Template Página
 ```html
 <h1>Olá {{title}}</h1>
-
 ```
+
+# Funcionalidades do Handlebars
+* Ifs
+```html
+{{#if isLoggedIn}}
+<p>Welcome back!</p>
+{{else}}
+<p>Please log in.</p>
+{{/if}}
+```
+
