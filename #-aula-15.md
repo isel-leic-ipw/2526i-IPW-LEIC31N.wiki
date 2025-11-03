@@ -45,10 +45,16 @@ app.get('/', (req, res) => {
 });
 ```
 
-* Utilização
-```
-//  route
-app.get('/', (req, res) => {
-    res.render('index', { title: 'IPW!' });
-});
+* Template Main
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+        <title>{{title}}</title>
+    </head>
+    <body>
+    {{{body}}}
+    </body>
+</html>
 ```
