@@ -83,5 +83,9 @@ app.get('/', (req, res) => {
 </ul>
 ```
 
+* Incluir outros templates
+```html
+{{> header}}
+```
 
 
