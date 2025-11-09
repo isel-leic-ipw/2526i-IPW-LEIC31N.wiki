@@ -75,6 +75,31 @@ GET http://{{host}}:{{port}}/_all
 > PUT http://{{host}}:{{port}}/[index name]
 > ```
 > ```
+> ###
 > # Criar um Indice
 > PUT http://{{host}}:{{port}}/tarefas
 > ```
+
+#### Eliminar um indice
+> ```json
+> DELETE http://{{host}}:{{port}}/{{index}}
+> ```
+> ```
+> ###
+> # Eliminar um Indice
+> DELETE http://{{host}}:{{port}}/tasks
+> ```
+
+#### Criar documento com POST
+> ```json
+> POST http://{{host}}:{{port}}/{{index}}/{{id atribute}}
+> ```
+> ```
+> ###
+> # Criar documento com POST
+> POST http://{{host}}:{{port}}/tasks/_taskId
+> Content-Type: application/json
+> 
+> { "taskId": 1, "taskName": "Limpar o pó", "taskAssignedUser": "1"}
+> ```
+
