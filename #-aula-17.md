@@ -49,15 +49,19 @@ GET http://localhost:9200/tarefas
 @host = localhost
 @port = 9200
 ```
+#### Detalhe sobre a BD
+```json
+http://{{host}}:{{port}}
+```
+```
+GET http://{{host}}:{{port}}
+```
+
 #### Obter todos os indices
-`json
+```json
 http://{{host}}:{{port}}/_all
-`
+```
 ```
 GET http://{{host}}:{{port}}/_all
 ```
-#### Obter todos os indices
-`http://{{host}}:{{port}}/_all`
-```
-GET http://{{host}}:{{port}}/_all
-```
+
