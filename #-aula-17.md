@@ -49,12 +49,14 @@ GET http://localhost:9200/tarefas
 @host = localhost
 @port = 9200
 ```
-1. #### Obter todos os indices
-`http://{{host}}:{{port}}/_all`
+#### Obter todos os indices
+`json
+http://{{host}}:{{port}}/_all
+`
 ```
 GET http://{{host}}:{{port}}/_all
 ```
-1. #### Obter todos os indices
+#### Obter todos os indices
 `http://{{host}}:{{port}}/_all`
 ```
 GET http://{{host}}:{{port}}/_all
