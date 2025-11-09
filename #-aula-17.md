@@ -29,5 +29,24 @@
 * API Rest - Toda a comunicação com a BD é feita através da API REST
 
 ---
+# API Rest
+#### Formato do URL
+`POST /students`
+```json
+{
+  "name": "Ana Silva",
+  "number": 12345
+}
+```
+
+---
 # Exemplos
 
+#### Example Request Body for Creating a Student
+`POST /students`
+```json
+{
+  "name": "Ana Silva",
+  "number": 12345
+}
+```
