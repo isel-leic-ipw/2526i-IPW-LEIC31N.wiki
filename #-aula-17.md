@@ -149,4 +149,23 @@ GET http://{{host}}:{{port}}/_all
 > Content-Type: application/json
 > ```
 
+#### Pesquisa de documentos
+> ```json
+> GET http://{{host}}:{{port}}/{{index}}/_search
+> ```
+> ```
+> ###
+> # Pesquisa de documentos
+> GET http://{{host}}:{{port}}/tasks/_search
+> Content-Type: application/json
+> 
+> {
+>     "query": {
+>         "match": {
+>             "taskAssignedUser": "1"
+>         }
+>     }
+> }
+> ```
+
 
