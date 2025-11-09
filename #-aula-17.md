@@ -31,13 +31,17 @@
 ---
 # API Rest
 #### Formato do URL
-`POST /students`
+`http(s)://[server]:[port]/[index name]`
+Exemplo:
 ```json
-{
-  "name": "Ana Silva",
-  "number": 12345
-}
+GET http://localhost:9200/tarefas
 ```
+#### HTTP Method - Importante
+* GET - Obter, Listar
+* PUT - Criar
+* POST - Atualizar
+* DELETE - Eliminar
+
 
 ---
 # Exemplos
