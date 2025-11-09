@@ -28,3 +28,6 @@
 * Escalabilidade horizontal
 * API Rest - Toda a comunicação com a BD é feita através da API REST
 
+---
+# Exemplos
+
