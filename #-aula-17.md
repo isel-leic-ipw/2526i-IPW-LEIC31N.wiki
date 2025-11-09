@@ -154,8 +154,8 @@ GET http://{{host}}:{{port}}/_all
 > ```json
 > GET http://{{host}}:{{port}}/{{index}}/_search
 > ```
-> ```
 
+> ```
 > ###
 > # Pesquisa de documentos
 > GET http://{{host}}:{{port}}/tasks/_search
@@ -170,6 +170,7 @@ GET http://{{host}}:{{port}}/_all
 > }
 > ```
 
+> ```
 > ###
 > # Melhorando a pesquisa - Paginação
 > GET http://{{host}}:{{port}}/tasks/_search?from=0&size=1
