@@ -36,7 +36,7 @@ Exemplo:
 ```json
 GET http://localhost:9200/tarefas
 ```
-#### HTTP Method - Importante
+#### HTTP Method - Importante recordar
 * GET - Obter, Listar
 * PUT - Criar
 * POST - Atualizar
@@ -44,13 +44,8 @@ GET http://localhost:9200/tarefas
 
 
 ---
-# Exemplos
+# Exemplos de Administração
 
-#### Example Request Body for Creating a Student
-`POST /students`
-```json
-{
-  "name": "Ana Silva",
-  "number": 12345
-}
-```
+#### Obter todos os indices
+`http://{{host}}:{{port}}/_all`
+
