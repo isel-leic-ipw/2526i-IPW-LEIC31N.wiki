@@ -72,12 +72,12 @@ GET http://{{host}}:{{port}}/_all
 ```
 #### Create index
 > ```json
-> PUT http://{{host}}:{{port}}/[index name]
+> PUT http://{{host}}:{{port}}/{{index}}
 > ```
 > ```
 > ###
 > # Criar um Indice
-> PUT http://{{host}}:{{port}}/tarefas
+> PUT http://{{host}}:{{port}}/tasks
 > ```
 
 #### Eliminar um indice
