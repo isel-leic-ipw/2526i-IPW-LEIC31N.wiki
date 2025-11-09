@@ -92,14 +92,27 @@ GET http://{{host}}:{{port}}/_all
 
 #### Criar documento com POST
 > ```json
-> POST http://{{host}}:{{port}}/{{index}}/{{id atribute}}
+> POST http://{{host}}:{{port}}/{{index}}/_doc
 > ```
 > ```
 > ###
 > # Criar documento com POST
-> POST http://{{host}}:{{port}}/tasks/_taskId
+> POST http://{{host}}:{{port}}/tasks/_doc
 > Content-Type: application/json
 > 
 > { "taskId": 1, "taskName": "Limpar o pó", "taskAssignedUser": "1"}
+> ```
+
+#### Criar documento com PUT
+> ```json
+> POST http://{{host}}:{{port}}/{{index}}/_doc/{{id}}
+> ```
+> ```
+> ###
+> # Criar documento com POST
+> POST http://{{host}}:{{port}}/tasks/_doc/23
+> Content-Type: application/json
+> 
+> { "taskId": 23, "taskName": "Limpar o pó", "taskAssignedUser": "1"}
 > ```
 
