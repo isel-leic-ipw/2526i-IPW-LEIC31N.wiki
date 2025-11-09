@@ -127,3 +127,14 @@ GET http://{{host}}:{{port}}/_all
 > Content-Type: application/json
 > ```
 
+#### Eliminar um documento {{id}}
+> ```json
+> DELETE http://{{host}}:{{port}}/{{index}}/{{id}}
+> ```
+> ```
+> ###
+> # Eliminar um documento
+> DELETE http://{{host}}:{{port}}/tasks/23
+> Content-Type: application/json
+> ```
+
