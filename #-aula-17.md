@@ -75,5 +75,6 @@ GET http://{{host}}:{{port}}/_all
 > PUT http://{{host}}:{{port}}/[index name]
 > ```
 > ```
+> # Criar um Indice
 > PUT http://{{host}}:{{port}}/tarefas
 > ```
