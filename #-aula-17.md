@@ -54,3 +54,8 @@ GET http://localhost:9200/tarefas
 ```
 GET http://{{host}}:{{port}}/_all
 ```
+1. #### Obter todos os indices
+`http://{{host}}:{{port}}/_all`
+```
+GET http://{{host}}:{{port}}/_all
+```
