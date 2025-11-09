@@ -45,7 +45,12 @@ GET http://localhost:9200/tarefas
 
 ---
 # Exemplos de Administração
-
-#### Obter todos os indices
+```shell
+@host = localhost
+@port = 9200
+```
+1. #### Obter todos os indices
 `http://{{host}}:{{port}}/_all`
-
+```
+GET http://{{host}}:{{port}}/_all
+```
