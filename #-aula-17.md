@@ -127,14 +127,26 @@ GET http://{{host}}:{{port}}/_all
 > Content-Type: application/json
 > ```
 
+#### Obter um documento {{id}}
+> ```json
+> GET http://{{host}}:{{port}}/{{index}}/_doc/{{id}}
+> ```
+> ```
+> ###
+> # Obter um documento
+> GET http://{{host}}:{{port}}/tasks/_doc/23
+> Content-Type: application/json
+> ```
+
 #### Eliminar um documento {{id}}
 > ```json
-> DELETE http://{{host}}:{{port}}/{{index}}/{{id}}
+> DELETE http://{{host}}:{{port}}/{{index}}/_doc/{{id}}
 > ```
 > ```
 > ###
 > # Eliminar um documento
-> DELETE http://{{host}}:{{port}}/tasks/23
+> DELETE http://{{host}}:{{port}}/tasks/_doc/23
 > Content-Type: application/json
 > ```
+
 
