@@ -1,4 +1,30 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
-0 - Sumário
+# Sumário
 - Introdução ao elasticsearch
+
+---
+# Referencias
+[Rest API](https://www.elastic.co/docs/api/doc/elasticsearch-serverless/)
+[Instalação/Quick-start](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/local-development-installation-quickstart)
+
+---
+# História
+* Base de dados NoSQL baseada em Lucene (Apache Foundation)
+* Insere-se no dominio das base de dados documentais
+* Utilizada largamente em:
+  * para motores de busca em pesquisas textuais
+  * Bases de dados de Logs
+* Muitas vezes agrupado na arquitetura ELK (Elasticsearch/Logstash/Kibana)
+
+# Conceitos
+* Index - Equiparado a uma BD/Tabela
+* Document - Registo em formato JSON 
+* Field - Atributos dos documentos
+
+# Capacidades
+* Full Text Search
+* Agregações
+* Escalabilidade horizontal
+* API Rest - Toda a comunicação com a BD é feita através da API REST
+
