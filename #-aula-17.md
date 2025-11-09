@@ -110,9 +110,20 @@ GET http://{{host}}:{{port}}/_all
 > ```
 > ###
 > # Criar documento com POST
-> POST http://{{host}}:{{port}}/tasks/_doc/23
+> PUT http://{{host}}:{{port}}/tasks/_doc/23
 > Content-Type: application/json
 > 
 > { "taskId": 23, "taskName": "Limpar o pó", "taskAssignedUser": "1"}
+> ```
+
+#### Lista um indice
+> ```json
+> POST http://{{host}}:{{port}}/{{index}}/_search
+> ```
+> ```
+> ###
+> # Lista um indice
+> GET http://{{host}}:{{port}}/tasks/_search
+> Content-Type: application/json
 > ```
 
