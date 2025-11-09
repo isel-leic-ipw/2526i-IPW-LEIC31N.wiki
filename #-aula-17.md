@@ -65,3 +65,15 @@ http://{{host}}:{{port}}/_all
 GET http://{{host}}:{{port}}/_all
 ```
 
+# Exemplos de Utilização
+```shell
+@host = localhost
+@port = 9200
+```
+#### Create index
+> ```json
+> PUT http://{{host}}:{{port}}/[index name]
+> ```
+> ```
+> PUT http://{{host}}:{{port}}/tarefas
+> ```
