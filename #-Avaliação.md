@@ -11,6 +11,7 @@
 # Exames
 * **Exames** [DEI - Mapa de Exames - Semestre de inverno 2025/2026](https://www.isel.pt/sites/default/files/PSH/202526si/testesEx/DEI_EN_ER_EE_251015.pdf)
 
-### Link apenas por conveniencia de acesso. Não dispensa a consulta via a página oficial para o efeito.
+### Link colocado apenas por conveniência de acesso. 
+### Não dispensa a consulta via a página oficial para o efeito.
 ---
 
