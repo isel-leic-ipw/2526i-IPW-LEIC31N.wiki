@@ -1,0 +1,14 @@
+<img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
+
+# Sumário
+- Revisão da em grupos da Entrega I (A2)
+- Próxima sessão [Teams](https://teams.microsoft.com/meet/35350859845865?p=WAVrDdNOMSzqMs1y6K)
+---
+
+# Checklist de revisão
+* Nomenclatura utilizada segue um padrão?
+* Arquitetura da aplicação está por camadas
+* Swagger foi entregue?
+* Tem testes?
+* Qual a cobertura de testes (módulos)?
+* O programa executa?
