@@ -15,6 +15,7 @@
   * Nova implementação da layer de Data que passa de memoria para uma implementação com Elastic Search
   * Testes com SuperTest
 
+
 # Principais Considerações sobre o trabalho - Entrega 3
 * Trabalho mantém a estrutura evolutiva
 * Evolução da Arquitetura para esta fase
