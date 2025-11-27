@@ -7,11 +7,12 @@
 ---
 
 # Checklist de revisão
-* Nomenclatura utilizada segue um padrão?
-* Arquitetura da aplicação está por camadas
-* Swagger foi entregue?
-* Tem testes?
-* Qual a cobertura de testes (módulos)?
+* Trabalho Entregue?
+* % da dos requisitos implementados
+* Estrutura do REPO
+* Arquitetura e modelação da aplicação
+* Swagger e padrão das APIs
+* Tem testes? Qual a cobertura de testes (módulos)?
 * O programa executa?
 
 ---
