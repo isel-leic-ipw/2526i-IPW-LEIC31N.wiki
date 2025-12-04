@@ -8,5 +8,5 @@
 ---
 
 # Referencias
-[developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie)
-[Supertest](https://www.npmjs.com/package/supertest)
+* [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie)
+* [Supertest](https://www.npmjs.com/package/supertest)
