@@ -32,11 +32,13 @@ const users = {
 passport.serializeUser(serializeUser)
 passport.deserializeUser(deserializeUser)
 
+//dado um objeto User, devolve o username
 function serializeUser(user, done){
     console.log("serializeUser")
     done(null, user.username)
 }
 
+//dado um username, devolve um objeto User
 function deserializeUser(username, done){
     console.log("deserializeUser")
     done(null, users[username])
