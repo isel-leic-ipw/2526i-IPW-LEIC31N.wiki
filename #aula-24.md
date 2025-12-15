@@ -13,3 +13,14 @@ import expressSession from 'express-session'
 import passport from 'passport'
 const app = express() 
 ```
+2. Inicialização
+```javascript
+app.use(express.urlencoded({extended:false}))
+app.use(expressSession({secret : 'IPW 2025', resave : true, saveUninitialized : true}))
+app.use(passport.initialize())
+app.use(passport.session())
+```
+
+
+
+
