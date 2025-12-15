@@ -5,5 +5,11 @@
 
 ---
 
-# Referencias
-* 
+# Checklist
+1. Instalar dependencias
+```javascript
+import express from 'express'
+import expressSession from 'express-session'
+import passport from 'passport'
+const app = express() 
+```
