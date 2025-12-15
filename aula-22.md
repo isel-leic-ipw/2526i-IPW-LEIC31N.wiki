@@ -2,7 +2,6 @@
 
 # Sumário
 - Cookies
-- Passport
 - SuperTest
 
 ---
