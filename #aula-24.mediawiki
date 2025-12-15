@@ -3,7 +3,8 @@
 # Sumário
 - Passport
 
----
+<br/>
+----
 
 # Checklist
 1. Instalar dependencias
@@ -131,7 +132,7 @@ const homeAuthenticatedHTML = (username) =>
     </html>`
 ```
 
----
+----
 
 # Teste
 * Página inicial de login[http://localhost:8080/](http://localhost:8080/){:target="_blank" rel="noopener"}
