@@ -1,7 +1,10 @@
 == Testes ==
 * Página inicial de login [http://localhost:8080 http://localhost:8080]
-* Página interna 'Home' Sem login [isAuthenticated](http://localhost:8080/auth/home)
+* Página interna 'Home' Sem login [http://localhost:8080/auth/home isAuthenticated]
 * Comprovar cookie
+* Login com sucesso
+* Login sem sucesso
+* Logout
 
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
