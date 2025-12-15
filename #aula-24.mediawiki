@@ -1,3 +1,8 @@
+== Testes ==
+* Página inicial de login [http://localhost:8080 http://localhost:8080]
+* Página interna 'Home' Sem login [isAuthenticated](http://localhost:8080/auth/home)
+* Comprovar cookie
+
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 == Sumário ==
@@ -135,7 +140,7 @@ const homeAuthenticatedHTML = (username) =>
 ----
 
 == Testes ==
-* Página inicial de login[http://localhost:8080/](http://localhost:8080/){:target="_blank" rel="noopener"}
+* Página inicial de login [http://localhost:8080/](http://localhost:8080/){:target="_blank" rel="noopener"}
 * Página interna 'Home' Sem login [isAuthenticated](http://localhost:8080/auth/home)
 * Comprovar cookie
 
