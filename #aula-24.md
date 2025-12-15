@@ -134,6 +134,8 @@ const homeAuthenticatedHTML = (username) =>
 ---
 
 # Teste
-* [http://localhost:8080/](http://localhost:8080/)
+* Página inicial de login[http://localhost:8080/](http://localhost:8080/)
+* Página interna 'Home' Sem login [isAuthenticated](http://localhost:8080/auth/home)
+* Comprovar cookie
 
 
