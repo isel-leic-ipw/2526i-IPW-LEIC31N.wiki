@@ -97,6 +97,39 @@ function logout(req, res){
     
 }
 ```
+7. Auxiliares
+```javascript
+//-- HTML templates
+const homeNotAuthenticatedHTML = `
+    <html>
+        <head>
+            <meta charset='utf-8'>
+            <Title> Demo Passport </Title>
+        </head>
+        <body>
+            <h1>Hello Unknown</h1>
+            <form action="/login" method="post">
+                Username: <input type="text" name="username">
+                Password: <input type="password" name="password">
+                <input type="submit" value="Login">
+            </form>
+        </body>
+    </html>`
+
+const homeAuthenticatedHTML = (username) => 
+    `<html>
+        <head>
+            <meta charset='utf-8'>
+            <Title> Demo Passport </Title>
+        </head>
+        <body>
+            <h1>Hello ${username}</h1>
+            <form action="/logout" method="post">
+                <input type="submit" value="Logout">
+            </form>
+        </body>
+    </html>`
+```
 
 
 
