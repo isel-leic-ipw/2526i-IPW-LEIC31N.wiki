@@ -20,6 +20,30 @@ app.use(expressSession({secret : 'IPW 2025', resave : true, saveUninitialized : 
 app.use(passport.initialize())
 app.use(passport.session())
 ```
+3. Estrutura de utilizadores
+```javascript
+const users = {
+	admin: { username: 'admin', email:'admin@mail.pt', password: 'admin' },
+	guest: { username: 'guest', email:'guest@mail.pt', password: '1234'  },
+}
+```
+4. Serializadores
+```javascript
+passport.serializeUser(serializeUser)
+passport.deserializeUser(deserializeUser)
+
+function serializeUser(user, done){
+    console.log("serializeUser")
+    done(null, user.username)
+}
+
+function deserializeUser(username, done){
+    console.log("deserializeUser")
+    done(null, users[username])
+}
+```
+
+
 
 
 
